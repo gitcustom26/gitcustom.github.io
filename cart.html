@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Оплата — DRIP CITY</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>DRIP CITY</h1>
+    <nav>
+      <a href="index.html">Назад</a>
+      <a href="profile.html">Кабинет</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Корзина</h2>
+    <div id="cart-items"></div>
+    <div id="cart-total" class="total">Итого: 0 ₽</div>
+
+    <div class="payment-form">
+      <h3>Оплатить через Telegram</h3>
+      <p>Нажмите "Оплатить" — откроется бот, где вы подтвердите заказ.</p>
+      
+      <input type="text" id="user-name" placeholder="Ваше имя">
+      <input type="email" id="user-email" placeholder="Email (для чека)">
+
+      <button class="btn" onclick="processPayment()">🚀 Оплатить через Telegram</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 DRIP CITY. Безопасная оплата через Telegram.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

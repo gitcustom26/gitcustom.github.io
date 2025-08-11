@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DRIP CITY | Streetwear</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>DRIP CITY</h1>
+    <nav>
+      <a href="index.html">Магазин</a>
+      <a href="cart.html">Корзина <span id="cart-count">(0)</span></a>
+      <a href="profile.html">Кабинет</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <h2>Свежий Drip. Только у нас.</h2>
+      <p>Y2K • Sk8 • Drill • Streetwear</p>
+    </section>
+
+    <section class="products" id="products"></section>
+
+    <section class="reviews">
+      <h3>Отзывы клиентов</h3>
+      <div id="reviews-list"></div>
+      <div class="review-form">
+        <input type="text" id="review-name" placeholder="Ваше имя">
+        <textarea id="review-text" placeholder="Ваш отзыв"></textarea>
+        <button class="btn" onclick="addReview()">Отправить</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 DRIP CITY. Все права за улицей.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
